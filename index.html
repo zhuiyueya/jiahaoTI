@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>嘉豪指数测试</title>
+    <meta
+      name="description"
+      content="测测你到底是几级嘉豪。一个偏梗图感、偏社交传播的嘉豪人格测试。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="background">
+      <div class="mesh mesh-a"></div>
+      <div class="mesh mesh-b"></div>
+      <div class="grid"></div>
+    </div>
+
+    <main class="app-shell">
+      <section class="hero-card" data-screen="intro">
+        <p class="eyebrow">JIAHAO SIGNAL DETECTOR</p>
+        <h1>嘉豪指数测试</h1>
+        <p class="hero-copy">
+          不是测你有没有病，是测你出场三秒之后，旁边的人会不会在心里默念一句：
+          “这人有点嘉豪。”
+        </p>
+
+        <div class="hero-stats">
+          <div>
+            <span class="stat-label">维度</span>
+            <strong>4 项气质</strong>
+          </div>
+          <div>
+            <span class="stat-label">题目</span>
+            <strong>12 道快测</strong>
+          </div>
+          <div>
+            <span class="stat-label">结果</span>
+            <strong>6 种嘉豪型</strong>
+          </div>
+        </div>
+
+        <div class="hero-tags">
+          <span>装感</span>
+          <span>神秘感</span>
+          <span>表演欲</span>
+          <span>氛围感</span>
+        </div>
+
+        <button class="primary-button" id="start-button">开始测试</button>
+      </section>
+
+      <section class="quiz-card hidden" data-screen="quiz">
+        <div class="quiz-topbar">
+          <div>
+            <p class="eyebrow">QUESTION FLOW</p>
+            <h2 id="question-title"></h2>
+          </div>
+          <div class="progress-chip">
+            <span id="progress-text"></span>
+          </div>
+        </div>
+
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <div class="question-card">
+          <p class="question-kicker" id="question-kicker"></p>
+          <div class="answer-list" id="answer-list"></div>
+        </div>
+      </section>
+
+      <section class="result-card hidden" data-screen="result">
+        <div class="result-header">
+          <div>
+            <p class="eyebrow">RESULT PROFILE</p>
+            <h2 id="result-name"></h2>
+            <p class="result-summary" id="result-summary"></p>
+          </div>
+          <div class="result-badge" id="result-badge"></div>
+        </div>
+
+        <div class="result-grid">
+          <article class="result-panel quote-panel">
+            <p class="panel-label">一句话判词</p>
+            <blockquote id="result-quote"></blockquote>
+          </article>
+          <article class="result-panel">
+            <p class="panel-label">你的嘉豪画像</p>
+            <ul class="result-list" id="result-traits"></ul>
+          </article>
+          <article class="result-panel">
+            <p class="panel-label">维度雷达</p>
+            <div class="score-bars" id="score-bars"></div>
+          </article>
+          <article class="result-panel share-panel">
+            <p class="panel-label">分享文案</p>
+            <p id="share-copy"></p>
+            <button class="secondary-button" id="copy-button">复制结果文案</button>
+          </article>
+        </div>
+
+        <div class="result-actions">
+          <button class="primary-button" id="restart-button">再测一次</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
